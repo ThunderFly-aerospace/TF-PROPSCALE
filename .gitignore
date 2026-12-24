@@ -1,3 +1,8 @@
 *.gcode
 CAD/slicing/*.ini
 *.blend1
+
+# Outputs of processor3D
+/CAD/3mf/
+/CAD/json/
+/CAD/gcode/
